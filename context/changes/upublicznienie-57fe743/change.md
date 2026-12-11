@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-57fe743
 title: Zdjęcie ochrony pierwszej publikacji
-status: new
+status: preparing
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
