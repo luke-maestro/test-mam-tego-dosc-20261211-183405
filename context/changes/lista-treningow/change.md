@@ -1,7 +1,7 @@
 ---
 change_id: lista-treningow
 title: Ania widzi listę swoich treningów z datą, rodzajem i liczbą minut pod adresem aplikacji
-status: planned
+status: implementing
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null

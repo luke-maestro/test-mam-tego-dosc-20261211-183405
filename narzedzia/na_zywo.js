@@ -6,6 +6,7 @@
 import { randomUUID } from "node:crypto";
 import { writeFileSync } from "node:fs";
 import { instancja } from "./lokalnie.js";
+import { TRENINGI } from "../src/index.js";
 
 const lokalny = process.env.PORT ? randomUUID() : "";
 const serwer = lokalny
@@ -21,9 +22,12 @@ try {
   const odpowiedz = await fetch(new URL("/", adres), { headers: naglowki });
   const tekst = await odpowiedz.text();
   dowod = `strona: HTTP ${odpowiedz.status}`;
-  wynik = odpowiedz.status === 200 && tekst.includes("Dziennik treningów")
+  const brak = TRENINGI.filter((t) => !tekst.includes(`${t.data} · ${t.rodzaj} · ${t.minuty} min`));
+  wynik = odpowiedz.status === 200 && TRENINGI.length > 0 && brak.length === 0
     ? { wynik: "przeszło", powod: "strona odpowiada 200 z listą treningów" }
-    : { wynik: "nie przeszło", powod: `strona odpowiada HTTP ${odpowiedz.status}` };
+    : { wynik: "nie przeszło", powod: odpowiedz.status === 200
+      ? `na stronie brakuje treningów: ${brak.map((t) => t.data).join(", ")}`
+      : `strona odpowiada HTTP ${odpowiedz.status}` };
 } catch (blad) {
   wynik = { wynik: "nie przeszło", powod: `brak odpowiedzi: ${blad.message}` };
 }
