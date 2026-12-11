@@ -111,5 +111,5 @@ Usunięcie kodu flagi z Workera i testy dowodzące, że strona jest publiczna, a
 
 #### Automated
 
-- [x] 1.1 Testy C1 i C2 przechodzą (pliki zmienione tą fazą, ostatnia faza): `node --test test/lista.test.js test/strona.test.js`
-- [x] 1.2 Cały zestaw testów projektu przechodzi: `node --test`
+- [x] 1.1 Testy C1 i C2 przechodzą (pliki zmienione tą fazą, ostatnia faza): `node --test test/lista.test.js test/strona.test.js` — 1711a26
+- [x] 1.2 Cały zestaw testów projektu przechodzi: `node --test` — 1711a26
