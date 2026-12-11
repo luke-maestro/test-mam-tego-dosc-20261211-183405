@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-57fe743
 title: Zdjęcie ochrony pierwszej publikacji
-status: preparing
+status: planned
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -74,3 +74,7 @@ archived_at: null
   - Rekomendacja: ryzyko wysokie — warunek uprawnień z reguł ryzyka obowiązuje, a zgoda „tak, upublicznij” jest podstawą zmiany, nie zmienia jej poziomu.
   - Pytanie: czy ryzyko ma zostać wysokie?
   - Odpowiedź do zatwierdzenia: „tak” przyjmuje rekomendację
+
+## Pytania do człowieka
+
+- rodzaj: kryterium · krok: plan · pytanie: Czy C2 ma być sprawdzane testem czytającym źródło `src/index.js` (brak kodu podpisu i ciasteczka), czy wystarczy 404 na `/wejscie` i `/wejscie/<znak>`? (technika) · rekomendacja: dodać prosty test czytający źródło w `test/strona.test.js` · wybór: rekomendacja · rozstrzygnął: agent
