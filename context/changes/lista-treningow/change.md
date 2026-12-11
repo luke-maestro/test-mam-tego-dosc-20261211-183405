@@ -80,3 +80,7 @@ archived_at: null
   - Rekomendacja: dopisać osobną pozycję roadmapy po S-01 — dopisywanie wymaga miejsca na dane i innej oceny ryzyka.
   - Pytanie: czy dopisać pozycję roadmapy dla dopisywania treningów?
   - Odpowiedź do zatwierdzenia: „tak” przyjmuje rekomendację
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-11 18:40 · krok: implement · powód: odmowa uprawnień: Bash: sed -i 's/^status: implementing/status: implemented/' context/changes/lista-treningow/change.md; python3 /tmp/przebieg-rozmowy-kvx74m2c/grupa-1/publikacja-pierwsza/stan/skille-krokow/d73d546075a31edd/.claude/skills/impl-review/scripts/validate_change.py lista-treningow --rul… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
