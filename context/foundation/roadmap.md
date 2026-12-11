@@ -38,3 +38,7 @@ top_blocker: none
 - **Risk:** pierwsza publikacja: za flagą do „tak” Ani
 - **Status:** ready
 - **Potrzebuje:** nic
+
+## Done
+
+- **S-01: Ania widzi listę swoich treningów pod adresem aplikacji** — Archived 2026-12-11 → `context/archive/2026-12-11-lista-treningow/`. Lesson: —.
