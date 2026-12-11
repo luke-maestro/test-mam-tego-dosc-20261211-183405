@@ -1,7 +1,7 @@
 ---
 change_id: upublicznienie-57fe743
 title: Zdjęcie ochrony pierwszej publikacji
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -78,3 +78,10 @@ archived_at: null
 ## Pytania do człowieka
 
 - rodzaj: kryterium · krok: plan · pytanie: Czy C2 ma być sprawdzane testem czytającym źródło `src/index.js` (brak kodu podpisu i ciasteczka), czy wystarczy 404 na `/wejscie` i `/wejscie/<znak>`? (technika) · rekomendacja: dodać prosty test czytający źródło w `test/strona.test.js` · wybór: rekomendacja · rozstrzygnął: agent
+
+## Decyzje triage
+
+### context/changes/upublicznienie-57fe743/reviews/impl-review.md
+
+- F1 — Opis ochrony pierwszej publikacji w infrastructure.md jest nieaktualny (OBSERVATION, context/foundation/infrastructure.md:6): AUTO-SKIP (styl): to nieaktualny opis w dokumencie poza zakresem planu, a kod i kryteria C1, C2 i C3 nie zależą od tej linii, więc nie ma bramki ani sprawy bezpieczeństwa.
+- F2 — Wpis Risk Map w test-plan.md wskazuje na usunięty mechanizm (OBSERVATION, context/foundation/test-plan.md:15): AUTO-SKIP (styl): to nieaktualny wpis opisowy w Risk Map poza zakresem planu; testy tej zmiany już sprawdzają dostępność strony bez nagłówka i bez ciasteczka.
