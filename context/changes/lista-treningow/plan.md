@@ -70,6 +70,6 @@ Test odpowiedzi Workera na `/` oraz warunek „przeszło” w starterze wymagaj�
 
 #### Automated
 
-- [x] 1.1 Test listy przez Workera przechodzi
-- [x] 1.2 Starter „strona” przechodzi tylko z wierszami treningów
-- [x] 1.3 Cały zestaw testów przechodzi
+- [x] 1.1 Test listy przez Workera przechodzi — e1bab59
+- [x] 1.2 Starter „strona” przechodzi tylko z wierszami treningów — e1bab59
+- [x] 1.3 Cały zestaw testów przechodzi — e1bab59
