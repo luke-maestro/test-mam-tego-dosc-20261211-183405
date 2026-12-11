@@ -1,10 +1,10 @@
 ---
 change_id: upublicznienie-57fe743
 title: Zdjęcie ochrony pierwszej publikacji
-status: impl_reviewed
+status: archived
 created: 2026-12-11
 updated: 2026-12-11
-archived_at: null
+archived_at: 2026-12-11T18:50:53Z
 ---
 
 ## Notes
