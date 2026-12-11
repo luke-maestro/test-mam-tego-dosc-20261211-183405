@@ -98,6 +98,11 @@ Usunięcie kodu flagi z Workera i testy dowodzące, że strona jest publiczna, a
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: CLAUDE.md w zakresie zmian zmiany: usunięte pole „ochrona” z ## Wdrożenie i zdanie o fladze (zrobione w commicie intencji a74a1de, nie w tej fazie)
+  - **Why**: Zgoda człowieka na zdjęcie ochrony obejmowała zmianę ## Wdrożenie przez sesję główną przed autopilotem; plan jej nie wymienił, faza 1 nie dotyka CLAUDE.md
+  - **Criteria**: C1
+  - **Files**: `CLAUDE.md`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles. See `references/progress-format.md`.
@@ -106,5 +111,5 @@ Usunięcie kodu flagi z Workera i testy dowodzące, że strona jest publiczna, a
 
 #### Automated
 
-- [ ] 1.1 Testy C1 i C2 przechodzą (pliki zmienione tą fazą, ostatnia faza): `node --test test/lista.test.js test/strona.test.js`
-- [ ] 1.2 Cały zestaw testów projektu przechodzi: `node --test`
+- [x] 1.1 Testy C1 i C2 przechodzą (pliki zmienione tą fazą, ostatnia faza): `node --test test/lista.test.js test/strona.test.js`
+- [x] 1.2 Cały zestaw testów projektu przechodzi: `node --test`
