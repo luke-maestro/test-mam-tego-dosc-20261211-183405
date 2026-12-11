@@ -1,0 +1,5 @@
+# Koszty kroków: upublicznienie-57fe743
+
+| Krok | Sesja | Początek | Czas (s) | Model | Wejście | Wyjście | Odczyt cache | Zapis cache | Największy kontekst | Koszt USD | Czas modelu (s) | Czas narzędzi (s) | Testy | Pełne testy | Czas testów (s) | Pierwszy kontekst | Obroty | Pomocnicy | Poziom |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| research | 512ad925-7080-4994-8cd7-028360381de5 | 2026-12-11T18:45:21+00:00 | 34 | claude-sonnet-5-5 | 14 | 4524 | 158753 | 19663 | 29211 | 0.1398 | 32 | 1 | 0 | 0 | 0 | 18519 | 14 | 0 | medium |
